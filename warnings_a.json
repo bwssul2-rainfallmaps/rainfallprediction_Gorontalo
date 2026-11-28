@@ -1,8 +1,8 @@
 {
   "map": "a",
   "area": "Limboto - Bolango - Bone Basin",
-  "generated": "28 November 2026 11:59",
-  "last_update": "2026-11-28T03:59:49Z",
+  "generated": "29 November 2026 02:17",
+  "last_update": "2026-11-28T18:18:03Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,10 +12,78 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": false,
+  "has_warnings": true,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 0,
-  "stations": [],
-  "summary": []
+  "n_moderate": 6,
+  "stations": [
+    {
+      "lat": 0.507739,
+      "lon": 123.224852,
+      "peak_mm": 7.2,
+      "expected_24h_mm": 16.3,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.502984,
+      "lon": 123.62691,
+      "peak_mm": 6.3,
+      "expected_24h_mm": 15.3,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.570415,
+      "lon": 123.107009,
+      "peak_mm": 7.2,
+      "expected_24h_mm": 15.2,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.481546,
+      "lon": 123.363297,
+      "peak_mm": 7.2,
+      "expected_24h_mm": 15.9,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.60248,
+      "lon": 123.200672,
+      "peak_mm": 7.5,
+      "expected_24h_mm": 15.6,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.565496,
+      "lon": 123.328449,
+      "peak_mm": 7.5,
+      "expected_24h_mm": 16.3,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    }
+  ],
+  "summary": [
+    "MODERATE: Peak 7.2 mm / 24h 16.3 mm @ (0.508, 123.225)",
+    "MODERATE: Peak 6.3 mm / 24h 15.3 mm @ (0.503, 123.627)",
+    "MODERATE: Peak 7.2 mm / 24h 15.2 mm @ (0.570, 123.107)",
+    "MODERATE: Peak 7.2 mm / 24h 15.9 mm @ (0.482, 123.363)",
+    "MODERATE: Peak 7.5 mm / 24h 15.6 mm @ (0.602, 123.201)",
+    "MODERATE: Peak 7.5 mm / 24h 16.3 mm @ (0.565, 123.328)"
+  ]
 }
