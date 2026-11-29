@@ -1,8 +1,8 @@
 {
   "map": "b",
   "area": "Paguyaman",
-  "generated": "29 November 2026 08:43",
-  "last_update": "2026-11-29T00:43:59Z",
+  "generated": "30 November 2026 02:46",
+  "last_update": "2026-11-29T18:46:31Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,133 +12,10 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": true,
+  "has_warnings": false,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 11,
-  "stations": [
-    {
-      "lat": 0.649374,
-      "lon": 122.158923,
-      "peak_mm": 7.1,
-      "expected_24h_mm": 17.3,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.523573,
-      "lon": 122.398457,
-      "peak_mm": 9.0,
-      "expected_24h_mm": 19.4,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.677338,
-      "lon": 122.338574,
-      "peak_mm": 7.9,
-      "expected_24h_mm": 16.3,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.518877,
-      "lon": 122.233778,
-      "peak_mm": 7.1,
-      "expected_24h_mm": 16.3,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.584125,
-      "lon": 122.518224,
-      "peak_mm": 8.4,
-      "expected_24h_mm": 16.9,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.630731,
-      "lon": 122.428399,
-      "peak_mm": 9,
-      "expected_24h_mm": 18.4,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.584125,
-      "lon": 122.308632,
-      "peak_mm": 8.9,
-      "expected_24h_mm": 19.0,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.658695,
-      "lon": 122.248749,
-      "peak_mm": 8.0,
-      "expected_24h_mm": 17.4,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.50302,
-      "lon": 122.323603,
-      "peak_mm": 8.5,
-      "expected_24h_mm": 18.7,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.733265,
-      "lon": 122.158923,
-      "peak_mm": 6.4,
-      "expected_24h_mm": 16.9,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.677338,
-      "lon": 122.084069,
-      "peak_mm": 6.6,
-      "expected_24h_mm": 17.9,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    }
-  ],
-  "summary": [
-    "MODERATE: Peak 7.1 mm / 24h 17.3 mm @ (0.649, 122.159)",
-    "MODERATE: Peak 9.0 mm / 24h 19.4 mm @ (0.524, 122.398)",
-    "MODERATE: Peak 7.9 mm / 24h 16.3 mm @ (0.677, 122.339)",
-    "MODERATE: Peak 7.1 mm / 24h 16.3 mm @ (0.519, 122.234)",
-    "MODERATE: Peak 8.4 mm / 24h 16.9 mm @ (0.584, 122.518)",
-    "MODERATE: Peak 9.0 mm / 24h 18.4 mm @ (0.631, 122.428)",
-    "MODERATE: Peak 8.9 mm / 24h 19.0 mm @ (0.584, 122.309)",
-    "MODERATE: Peak 8.0 mm / 24h 17.4 mm @ (0.659, 122.249)",
-    "MODERATE: Peak 8.5 mm / 24h 18.7 mm @ (0.503, 122.324)",
-    "MODERATE: Peak 6.4 mm / 24h 16.9 mm @ (0.733, 122.159)",
-    "MODERATE: Peak 6.6 mm / 24h 17.9 mm @ (0.677, 122.084)"
-  ]
+  "n_moderate": 0,
+  "stations": [],
+  "summary": []
 }
