@@ -5,7 +5,7 @@ permissions:
 
 on:
   schedule:
-    - cron: '19 03,06,18 * * *'
+    - cron: '19 01,04,16 * * *'
       timezone: 'Asia/Singapore'
   workflow_dispatch:
 
