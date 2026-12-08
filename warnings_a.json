@@ -1,8 +1,8 @@
 {
   "map": "a",
   "area": "Limboto - Bolango - Bone Basin",
-  "generated": "08 December 2026 07:25",
-  "last_update": "2026-12-07T23:25:58Z",
+  "generated": "09 December 2026 04:28",
+  "last_update": "2026-12-08T20:28:33Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,34 +12,10 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": true,
+  "has_warnings": false,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 2,
-  "stations": [
-    {
-      "lat": 0.378843,
-      "lon": 123.420817,
-      "peak_mm": 6.7,
-      "expected_24h_mm": 15.1,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    },
-    {
-      "lat": 0.481546,
-      "lon": 123.363297,
-      "peak_mm": 6.7,
-      "expected_24h_mm": 15.2,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    }
-  ],
-  "summary": [
-    "MODERATE: Peak 6.7 mm / 24h 15.1 mm @ (0.379, 123.421)",
-    "MODERATE: Peak 6.7 mm / 24h 15.2 mm @ (0.482, 123.363)"
-  ]
+  "n_moderate": 0,
+  "stations": [],
+  "summary": []
 }
