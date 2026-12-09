@@ -1,8 +1,8 @@
 {
   "map": "b",
   "area": "Paguyaman",
-  "generated": "09 December 2026 04:29",
-  "last_update": "2026-12-08T20:29:38Z",
+  "generated": "10 December 2026 07:30",
+  "last_update": "2026-12-09T23:30:15Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,23 +12,10 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": true,
+  "has_warnings": false,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 1,
-  "stations": [
-    {
-      "lat": 0.630731,
-      "lon": 122.009214,
-      "peak_mm": 6.8,
-      "expected_24h_mm": 15.2,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    }
-  ],
-  "summary": [
-    "MODERATE: Peak 6.8 mm / 24h 15.2 mm @ (0.631, 122.009)"
-  ]
+  "n_moderate": 0,
+  "stations": [],
+  "summary": []
 }
