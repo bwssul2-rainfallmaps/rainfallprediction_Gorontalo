@@ -1,8 +1,8 @@
 {
   "map": "c",
   "area": "Randangan",
-  "generated": "29 December 2026 03:09",
-  "last_update": "2026-12-28T19:09:04Z",
+  "generated": "29 December 2026 10:29",
+  "last_update": "2026-12-29T02:29:14Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,23 +12,10 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": true,
+  "has_warnings": false,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 1,
-  "stations": [
-    {
-      "lat": 0.460289,
-      "lon": 121.133057,
-      "peak_mm": 4.2,
-      "expected_24h_mm": 18.5,
-      "max_pop": 100,
-      "level": "moderate",
-      "peak_level": "normal",
-      "h24_level": "moderate"
-    }
-  ],
-  "summary": [
-    "MODERATE: Peak 4.2 mm / 24h 18.5 mm @ (0.460, 121.133)"
-  ]
+  "n_moderate": 0,
+  "stations": [],
+  "summary": []
 }
