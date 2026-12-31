@@ -1,8 +1,8 @@
 {
   "map": "c",
   "area": "Randangan",
-  "generated": "31 December 2026 00:12",
-  "last_update": "2026-12-30T16:12:31Z",
+  "generated": "31 December 2026 08:31",
+  "last_update": "2026-12-31T00:31:23Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
@@ -12,10 +12,45 @@
     "h24_extreme_mm": 50.0,
     "h24_moderate_mm": 15.0
   },
-  "has_warnings": false,
+  "has_warnings": true,
   "n_heavy": 0,
   "n_extreme": 0,
-  "n_moderate": 0,
-  "stations": [],
-  "summary": []
+  "n_moderate": 3,
+  "stations": [
+    {
+      "lat": 0.582721,
+      "lon": 121.291988,
+      "peak_mm": 5.1,
+      "expected_24h_mm": 15.5,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.460289,
+      "lon": 121.133057,
+      "peak_mm": 4.8,
+      "expected_24h_mm": 22.6,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    },
+    {
+      "lat": 0.484172,
+      "lon": 121.321123,
+      "peak_mm": 5.0,
+      "expected_24h_mm": 17.7,
+      "max_pop": 100,
+      "level": "moderate",
+      "peak_level": "normal",
+      "h24_level": "moderate"
+    }
+  ],
+  "summary": [
+    "MODERATE: Peak 5.1 mm / 24h 15.5 mm @ (0.583, 121.292)",
+    "MODERATE: Peak 4.8 mm / 24h 22.6 mm @ (0.460, 121.133)",
+    "MODERATE: Peak 5.0 mm / 24h 17.7 mm @ (0.484, 121.321)"
+  ]
 }
