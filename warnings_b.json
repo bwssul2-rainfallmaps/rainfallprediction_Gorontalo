@@ -1,8 +1,8 @@
 {
   "map": "b",
   "area": "Paguyaman",
-  "generated": "01 January 2027 00:28",
-  "last_update": "2026-12-31T16:28:59Z",
+  "generated": "01 January 2027 08:43",
+  "last_update": "2027-01-01T00:43:26Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,

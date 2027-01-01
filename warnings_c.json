@@ -1,8 +1,8 @@
 {
   "map": "c",
   "area": "Randangan",
-  "generated": "01 January 2027 00:30",
-  "last_update": "2026-12-31T16:30:06Z",
+  "generated": "01 January 2027 08:44",
+  "last_update": "2027-01-01T00:44:33Z",
   "timezone": "UTC+8",
   "thresholds": {
     "peak_heavy_mm": 20.0,
